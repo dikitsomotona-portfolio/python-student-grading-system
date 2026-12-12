@@ -78,6 +78,3 @@ python Dikitso_Motona_Grading_System.py
 
 - [Dikitso_Motona_Grading_System.py](Dikitso_Motona_Grading_System%20.py) – Contains the complete Student Grading Management System.
 
-## 📁 Project Files
-
-- `Dikitso_Motona_Grading_System.py` – Contains the complete application, including student management functionality, grade calculations, validation, exception handling and testing.
